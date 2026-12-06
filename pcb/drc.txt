@@ -1,0 +1,94 @@
+** Drc report for maglev_pad.kicad_pcb **
+** Created on 2026-12-03T17:21:08 **
+** Report includes: Errors, Warnings **
+
+** Found 22 DRC violations **
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1987 mm)
+    Local override; error
+    @(125.8660 mm, 115.2481 mm): Track [GND] on B.Cu, length 0.7075 mm
+    @(125.2163 mm, 116.5512 mm): Pad 2 [+3V3] of U8 on B.Cu
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.1944 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(58.8200 mm, 96.8000 mm): Pad A1 [GND] of J2 on B.Cu
+    @(59.8950 mm, 97.1100 mm): NPTH pad of J2
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.1944 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(58.8200 mm, 103.2000 mm): Pad A12 [GND] of J2 on B.Cu
+    @(59.8950 mm, 102.8900 mm): NPTH pad of J2
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.1944 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(58.8200 mm, 103.2000 mm): Pad B1 [GND] of J2 on B.Cu
+    @(59.8950 mm, 102.8900 mm): NPTH pad of J2
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.1944 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(58.8200 mm, 96.8000 mm): Pad B12 [GND] of J2 on B.Cu
+    @(59.8950 mm, 97.1100 mm): NPTH pad of J2
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(97.1000 mm, 129.8400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(97.1000 mm, 131.2400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(97.8000 mm, 129.1400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(97.8000 mm, 130.5400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(97.8000 mm, 131.9400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(98.5000 mm, 129.8400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(98.5000 mm, 131.2400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(99.2000 mm, 129.1400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(99.2000 mm, 130.5400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(99.2000 mm, 131.9400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(99.9000 mm, 129.8400 mm): PTH pad 41 [GND] of U1
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 电路板配置约束; error
+    @(99.9000 mm, 131.2400 mm): PTH pad 41 [GND] of U1
+[starved_thermal]: 缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 B.Cu; 填充区 最小引线数量 2; 实际 1)
+    Local override; error
+    @(146.0000 mm, 100.0000 mm): Zone [GND] on B.Cu, priority 0
+    @(58.8200 mm, 96.8000 mm): Pad A1 [GND] of J2 on B.Cu
+[starved_thermal]: 缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 B.Cu; 填充区 最小引线数量 2; 实际 1)
+    Local override; error
+    @(146.0000 mm, 100.0000 mm): Zone [GND] on B.Cu, priority 0
+    @(58.8200 mm, 96.8000 mm): Pad B12 [GND] of J2 on B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(100.0000 mm, 100.0000 mm): Circle on Edge.Cuts
+    @(90.8000 mm, 145.9000 mm): Segment of U1 on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(100.0000 mm, 100.0000 mm): Circle on Edge.Cuts
+    @(90.8000 mm, 145.9000 mm): Segment of U1 on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(100.0000 mm, 100.0000 mm): Circle on Edge.Cuts
+    @(109.2000 mm, 145.9000 mm): Segment of U1 on B.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
